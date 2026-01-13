@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Tecnología de Punta</title>
+	<style>
+		body {
+			background-color: #f2f2f2;
+			font-family: Arial, sans-serif;
+		}
+		
+		h1 {
+			color: #00698f;
+			font-size: 36px;
+			text-align: center;
+		}
+		
+		h2 {
+			color: #0097a7;
+			font-size: 24px;
+		}
+		
+		p {
+			font-size: 18px;
+		}
+		
+		.imagen {
+			width: 50%;
+			height: auto;
+			margin: 20px auto;
+			display: block;
+		}
+	</style>
+</head>
+<body>
+	<h1>Tecnología de Punta</h1>
+	<h2>Inteligencia Artificial</h2>
+	<p>La inteligencia artificial (IA) es la capacidad de un sistema informático para realizar tareas que normalmente requieren inteligencia humana, como el aprendizaje, la resolución de problemas y la toma de decisiones.</p>
+	<img src="https:                                                           
+	<h2>Realidad Virtual</h2>
+	<p>La realidad virtual (RV) es una tecnología que permite a los usuarios experimentar entornos y situaciones simuladas de manera interactiva y en tiempo real.</p>
+	<img src="https://picsum.photos/200/301" alt="Imagen de RV" class="imagen">
+</body>
+</html>
